@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "market": "SE",
+  "generated_at": "2026-07-30T08:18:38Z",
+  "providers": [
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "summary": "Music and podcast streaming with offline listening on Premium.",
+      "category": "music",
+      "brand_color": "#1DB954",
+      "website_url": "https://www.spotify.com/",
+      "management_url": "https://www.spotify.com/account/overview/",
+      "last_checked_at": "2026-07-30T08:18:38Z",
+      "scrape_ok": true,
+      "plans": [
+        {
+          "slug": "spotify-individual",
+          "name": "Premium Individual",
+          "summary": "One ad-free account with offline downloads.",
+          "price_cents": 12900,
+          "currency": "SEK",
+          "billing_period": "monthly",
+          "tier_rank": 0,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:38Z",
+          "attributes": [
+            {
+              "kind": "profiles",
+              "label": "Accounts",
+              "value": "1",
+              "highlight": false
+            },
+            {
+              "kind": "ads",
+              "label": "Ads",
+              "value": "No",
+              "highlight": true
+            },
+            {
+              "kind": "downloads",
+              "label": "Offline downloads",
+              "value": "Yes",
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "slug": "spotify-duo",
+          "name": "Premium Duo",
+          "summary": "Two accounts for partners at one address.",
+          "price_cents": 18900,
+          "currency": "SEK",
+          "billing_period": "monthly",
+          "tier_rank": 1,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:38Z",
+          "attributes": [
+            {
+              "kind": "profiles",
+              "label": "Accounts",
+              "value": "2",
+              "highlight": true
+            },
+            {
+              "kind": "other",
+              "label": "Duo Mix playlist",
+              "value": "Included",
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "slug": "spotify-family",
+          "name": "Premium Family",
+          "summary": "Six accounts, parental controls and a shared mix.",
+          "price_cents": 21900,
+          "currency": "SEK",
+          "billing_period": "monthly",
+          "tier_rank": 2,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:38Z",
+          "attributes": [
+            {
+              "kind": "profiles",
+              "label": "Accounts",
+              "value": "6",
+              "highlight": true
+            },
+            {
+              "kind": "other",
+              "label": "Parental controls",
+              "value": "Included",
+              "highlight": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

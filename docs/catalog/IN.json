@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "market": "IN",
+  "generated_at": "2026-07-30T08:18:44Z",
+  "providers": [
+    {
+      "slug": "apple-one",
+      "name": "Apple One",
+      "summary": "Bundles Apple Music, TV+, Arcade and iCloud+ storage.",
+      "category": "streaming",
+      "brand_color": "#555555",
+      "website_url": "https://www.apple.com/apple-one/",
+      "management_url": "https://apps.apple.com/account/subscriptions",
+      "last_checked_at": "2026-07-30T08:18:44Z",
+      "scrape_ok": true,
+      "plans": [
+        {
+          "slug": "apple-one-individual",
+          "name": "Individual",
+          "summary": "Music, TV+, Arcade and 50 GB iCloud+.",
+          "price_cents": 19500,
+          "currency": "INR",
+          "billing_period": "monthly",
+          "tier_rank": 0,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:44Z",
+          "attributes": [
+            {
+              "kind": "storage",
+              "label": "iCloud+ storage",
+              "value": "50 GB",
+              "highlight": false
+            },
+            {
+              "kind": "profiles",
+              "label": "People",
+              "value": "1",
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "slug": "apple-one-family",
+          "name": "Family",
+          "summary": "Up to five family members with 200 GB iCloud+.",
+          "price_cents": 36500,
+          "currency": "INR",
+          "billing_period": "monthly",
+          "tier_rank": 1,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:44Z",
+          "attributes": [
+            {
+              "kind": "storage",
+              "label": "iCloud+ storage",
+              "value": "200 GB",
+              "highlight": true
+            },
+            {
+              "kind": "profiles",
+              "label": "People",
+              "value": "6",
+              "highlight": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

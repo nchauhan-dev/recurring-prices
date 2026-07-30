@@ -1,0 +1,197 @@
+{
+  "default": "US",
+  "markets": [
+    {
+      "code": "US",
+      "name": "United States",
+      "currency": "USD",
+      "providers": 12,
+      "plans": 29,
+      "updated_at": "2026-07-30T08:19:19Z"
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "currency": "CAD",
+      "providers": 7,
+      "plans": 18,
+      "updated_at": "2026-07-30T08:19:50Z"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "providers": 7,
+      "plans": 18,
+      "updated_at": "2026-07-30T08:19:32Z"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 6,
+      "updated_at": "2026-07-30T08:19:36Z"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:58Z"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:20:11Z"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:20:06Z"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:44Z"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "currency": "EUR",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:20:00Z"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "currency": "SEK",
+      "providers": 1,
+      "plans": 3,
+      "updated_at": "2026-07-30T08:18:38Z"
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "currency": "NOK",
+      "providers": 1,
+      "plans": 2,
+      "updated_at": "2026-07-30T08:19:09Z"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "currency": "DKK",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:20:02Z"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "currency": "PLN",
+      "providers": 1,
+      "plans": 3,
+      "updated_at": "2026-07-30T08:18:36Z"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "currency": "CHF",
+      "providers": 1,
+      "plans": 3,
+      "updated_at": "2026-07-30T08:19:22Z"
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "currency": "AUD",
+      "providers": 4,
+      "plans": 11,
+      "updated_at": "2026-07-30T08:19:42Z"
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "currency": "NZD",
+      "providers": 2,
+      "plans": 6,
+      "updated_at": "2026-07-30T08:20:08Z"
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "currency": "JPY",
+      "providers": 1,
+      "plans": 2,
+      "updated_at": "2026-07-30T08:18:52Z"
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "currency": "KRW",
+      "providers": 1,
+      "plans": 2,
+      "updated_at": "2026-07-30T08:18:57Z"
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "currency": "INR",
+      "providers": 1,
+      "plans": 2,
+      "updated_at": "2026-07-30T08:18:44Z"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "currency": "SGD",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:16Z"
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "currency": "BRL",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:46Z"
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "currency": "MXN",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:56Z"
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "currency": "ARS",
+      "providers": 1,
+      "plans": 2,
+      "updated_at": "2026-07-30T08:19:14Z"
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "currency": "AED",
+      "providers": 2,
+      "plans": 5,
+      "updated_at": "2026-07-30T08:19:34Z"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": 2,
+  "market": "AE",
+  "generated_at": "2026-07-30T08:19:34Z",
+  "providers": [
+    {
+      "slug": "amazon-prime",
+      "name": "Amazon Prime",
+      "summary": "Delivery benefits bundled with Prime Video and Music.",
+      "category": "streaming",
+      "brand_color": "#FF9900",
+      "website_url": "https://www.amazon.com/prime",
+      "management_url": "https://www.amazon.com/gp/primecentral",
+      "last_checked_at": "2026-07-30T08:18:46Z",
+      "scrape_ok": true,
+      "plans": [
+        {
+          "slug": "amazon-prime-monthly",
+          "name": "Prime Monthly",
+          "summary": "Rolling monthly membership.",
+          "price_cents": 1600,
+          "currency": "AED",
+          "billing_period": "monthly",
+          "tier_rank": 0,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:46Z",
+          "attributes": [
+            {
+              "kind": "other",
+              "label": "Prime Video",
+              "value": "Included",
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "slug": "amazon-prime-annual",
+          "name": "Prime Annual",
+          "summary": "Yearly membership at a lower effective rate.",
+          "price_cents": 14000,
+          "currency": "AED",
+          "billing_period": "annual",
+          "tier_rank": 1,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:18:46Z",
+          "attributes": [
+            {
+              "kind": "other",
+              "label": "Saving vs monthly",
+              "value": "About 3 months free",
+              "highlight": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "apple-one",
+      "name": "Apple One",
+      "summary": "Bundles Apple Music, TV+, Arcade and iCloud+ storage.",
+      "category": "streaming",
+      "brand_color": "#555555",
+      "website_url": "https://www.apple.com/apple-one/",
+      "management_url": "https://apps.apple.com/account/subscriptions",
+      "last_checked_at": "2026-07-30T08:19:34Z",
+      "scrape_ok": true,
+      "plans": [
+        {
+          "slug": "apple-one-individual",
+          "name": "Individual",
+          "summary": "Music, TV+, Arcade and 50 GB iCloud+.",
+          "price_cents": 4995,
+          "currency": "AED",
+          "billing_period": "monthly",
+          "tier_rank": 0,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:19:34Z",
+          "attributes": [
+            {
+              "kind": "storage",
+              "label": "iCloud+ storage",
+              "value": "50 GB",
+              "highlight": false
+            },
+            {
+              "kind": "profiles",
+              "label": "People",
+              "value": "1",
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "slug": "apple-one-family",
+          "name": "Family",
+          "summary": "Up to five family members with 200 GB iCloud+.",
+          "price_cents": 6295,
+          "currency": "AED",
+          "billing_period": "monthly",
+          "tier_rank": 1,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:19:34Z",
+          "attributes": [
+            {
+              "kind": "storage",
+              "label": "iCloud+ storage",
+              "value": "200 GB",
+              "highlight": true
+            },
+            {
+              "kind": "profiles",
+              "label": "People",
+              "value": "6",
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "slug": "apple-one-premier",
+          "name": "Premier",
+          "summary": "Adds News+ and Fitness+ with 2 TB of storage.",
+          "price_cents": 9795,
+          "currency": "AED",
+          "billing_period": "monthly",
+          "tier_rank": 2,
+          "is_available": true,
+          "source": "live",
+          "updated_at": "2026-07-30T08:19:34Z",
+          "attributes": [
+            {
+              "kind": "storage",
+              "label": "iCloud+ storage",
+              "value": "2 TB",
+              "highlight": true
+            },
+            {
+              "kind": "other",
+              "label": "News+ and Fitness+",
+              "value": "Included",
+              "highlight": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
